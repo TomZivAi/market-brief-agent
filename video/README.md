@@ -33,3 +33,10 @@ Agent clips play muted and fill a 700×620 frame (cover). Generate them ~7s long
 
 ## Privacy
 The client-report mock uses a fictional client ("לקוח לדוגמה") and made-up figures. Do not drop real report screenshots into `public/screens/project-03-reports.*` unless every name and identifying detail is removed.
+
+## News reel: death cross (`DeathCrossReel`)
+1080×1920 vertical · 40 seconds. Everything editable (index, date, captions, chart data, the April 2025 line) is in `src/death-cross/data.ts`. Script and checklist: `NARRATION-death-cross.md`.
+```bash
+npm run render:deathcross   # -> out/death-cross-reel.mp4
+npm run still:deathcross    # cover frame -> out/death-cross-cover.png
+```

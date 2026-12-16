@@ -7,6 +7,8 @@
     "dev": "remotion studio",
     "render": "remotion render TomZivPromo out/tom-ziv-promo.mp4",
     "still": "remotion still TomZivPromo out/still.png",
+    "render:deathcross": "remotion render DeathCrossReel out/death-cross-reel.mp4",
+    "still:deathcross": "remotion still DeathCrossCover out/death-cross-cover.png --frame=330",
     "sfx": "node scripts/make-sfx.mjs"
   },
   "dependencies": {
